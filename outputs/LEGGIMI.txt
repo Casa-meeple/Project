@@ -1,0 +1,15 @@
+LA MIA LUDOTECA
+
+Apri index.html con un browser moderno: non servono installazione, account o server.
+
+PERSONALIZZAZIONE
+- Usa “Aggiungi gioco” per inserire titoli, giocatori, durata, difficoltà, categoria, descrizione, meccaniche e note personali.
+- Seleziona una scheda per leggerla e modificarla. Il cuore sulla scheda aggiunge o rimuove un preferito.
+- “Impostazioni” modifica nome, titolo, introduzione e piè di pagina. I filtri, la ricerca e i tag aiutano a trovare il prossimo gioco.
+- “Esporta dati” scarica un backup JSON. Puoi importarlo in seguito dallo stesso pulsante scegliendo il file JSON.
+- In locale, le modifiche vengono salvate nel browser e sul dispositivo in uso. Per trasferirle su un altro dispositivo, esporta e poi importa il JSON.
+
+DATI INIZIALI
+Il catalogo parte con 38 titoli di esempio ispirati ai giochi visibili nel sito di riferimento. Le informazioni descrittive e i tag sono esempi modificabili; controlla i dettagli e sostituiscili con i tuoi dati. Le copertine non sono incluse.
+
+Con Cloudflare Pages e Supabase configurati (istruzioni in README.md), il catalogo è pubblico, le modifiche sono riservate all'account proprietario e note e preferiti sono privati. Il primo accesso carica su Supabase i 38 giochi di esempio. Senza configurazione cloud, il sito resta utilizzabile in locale. Per pubblicarlo, carica l'intera cartella su GitHub e collegala a Cloudflare Pages.
